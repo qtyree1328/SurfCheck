@@ -3152,9 +3152,9 @@
   {
     "id": "45161",
     "name": "Muskegon Buoy, MI",
-    "type": "Buoy",
-    "lat": 43.185,
-    "lon": -86.354
+    "type": "Spotter Buoy",
+    "lat": 43.184,
+    "lon": -86.358
   },
   {
     "id": "45162",
@@ -3832,8 +3832,8 @@
     "id": "46061",
     "name": "Seal Rocks - Between Montague and Hinchinbrook Islands, AK",
     "type": "3-meter discus buoy w/ seal cage",
-    "lat": 60.23,
-    "lon": -146.837
+    "lat": 60.231,
+    "lon": -146.84
   },
   {
     "id": "46062",
