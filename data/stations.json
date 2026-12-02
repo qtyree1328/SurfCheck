@@ -990,8 +990,8 @@
     "id": "41043",
     "name": "NE PUERTO RICO - 170 NM NNE of San Juan, PR",
     "type": "3-meter foam buoy",
-    "lat": 21.09,
-    "lon": -64.864
+    "lat": 21.083,
+    "lon": -64.853
   },
   {
     "id": "41044",
@@ -1659,6 +1659,27 @@
     "lon": -88.212
   },
   {
+    "id": "42032",
+    "name": "UTMSI_BUOY_1 - Environmental List 1415.02 (SPOT-33114C)",
+    "type": "Spotter Buoy",
+    "lat": 27.838,
+    "lon": -96.5
+  },
+  {
+    "id": "42033",
+    "name": "UTMSI_BUOY_2 - Environmental List 1415 (SPOT-33112C)",
+    "type": "Spotter Buoy",
+    "lat": 27.84,
+    "lon": -97.0
+  },
+  {
+    "id": "42034",
+    "name": "UTMSI_BUOY_3 - Hydro List 1415.01 (SPOT-33553C)",
+    "type": "Spotter Buoy",
+    "lat": 27.843,
+    "lon": -97.0
+  },
+  {
     "id": "42035",
     "name": "GALVESTON,TX -  22 NM East of Galveston, TX",
     "type": "3-meter foam buoy",
@@ -1949,8 +1970,22 @@
     "id": "42409",
     "name": "GULF OF AMERICA - 247 NM South of New Orleans, LA",
     "type": "2.6-meter discus buoy",
-    "lat": 25.797,
-    "lon": -89.288
+    "lat": 25.799,
+    "lon": -89.291
+  },
+  {
+    "id": "42416",
+    "name": "MS_State_SPOT_33439C - Biloxi Spotter - Mississippi Sound",
+    "type": "Spotter Buoy",
+    "lat": 30.322,
+    "lon": -88.828
+  },
+  {
+    "id": "42417",
+    "name": "MS_State_SPOT_33441C - Gulfport Spotter - Mississippi Sound",
+    "type": "Spotter Buoy",
+    "lat": 30.319,
+    "lon": -88.973
   },
   {
     "id": "42534",
